@@ -428,3 +428,5 @@ ng serve
 - [ ] `POST /carros` no Spring Boot
 - [ ] Configuração global de CORS
 - [ ] Flyway para migrations versionadas
+
+## Criado por: Washiner Takeuchi
